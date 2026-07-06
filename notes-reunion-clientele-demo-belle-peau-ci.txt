@@ -1,0 +1,44 @@
+=== NOTES DE RÉUNION PROSPECT ===
+Date : 4 Juillet 2026
+Lieu : Abidjan, Cocody Riviera Palmeraie / En ligne via Zoom
+Consultant : Marius L. (Consultant Marketing Digital)
+
+1. INFORMATIONS PROSPECT
+- Entreprise : Belle Peau CI
+- Marque de cosmétiques naturels et soins dermatologiques adaptés au climat tropical et aux peaux africaines.
+- Contact : Mme Aïcha KOUASSI (Fondatrice & Directrice Générale)
+- Téléphone : +225 07 58 44 12 90
+- Email : aicha.kouassi@bellepeau-ci.com
+- Localisation : Abidjan (Boutique physique à Zone 4 et showroom à Riviera Palmeraie)
+- Secteur : Cosmétique / Beauté / E-commerce
+
+2. CONTEXTE & SITUATION ACTUELLE
+Belle Peau CI existe depuis 3 ans. Bonne notoriété locale grâce au bouche-à-oreille et à la qualité des produits (sérum éclat, crème hydratante au karité bio).
+Cependant, le chiffre d'affaires stagne depuis 6 mois. La vente repose à 80% sur les messages WhatsApp directs gérés à la main par la gérante et une assistante, ce qui crée des goulots d'étranglement et des erreurs de commande.
+Sur Instagram (@bellepeau_ci), ils ont environ 12 000 abonnés, mais les publications sont irrégulières, les visuels font "amateurs" et l'engagement baisse.
+Ils ont un site WordPress / WooCommerce créé l'an dernier, mais il est très lent, mal adapté sur smartphone (alors que 95% de leurs clients sont sur mobile) et le paiement par Mobile Money (Wave, Orange Money, MTN Money) plante régulièrement.
+
+3. PROBLÈMES IDENTIFIÉS & RISQUES
+- Perte de ventes quotidiennes à cause des bugs de paiement sur le site web.
+- Service client WhatsApp débordé, temps de réponse trop long (> 4 heures), les clients abandonnent.
+- Image de marque en décalage avec le positionnement "premium accessible" voulu par la fondatrice.
+- Risque : Si rien n'est fait avant la fin d'année et la saison sèche (pico de demande pour l'hydratation), ils vont se faire distancer par les nouvelles marques concurrentes très agressives sur TikTok et Instagram à Abidjan.
+
+4. OBJECTIFS & BESOINS PRIORITAIRES
+- Objectif principal : Multiplier par 2 le chiffre d'affaires en ligne d'ici 3 mois en automatisant la prise de commande.
+- Besoin 1 : Refonte express de la page de vente / site e-commerce mobile-first avec intégration impeccable et rapide de Wave et Orange Money (ex: PayDunya ou CinetPay).
+- Besoin 2 : Stratégie de contenu social media (Instagram Reels & TikTok) pour rajeunir l'image et éduquer sur la routine de soin.
+- Besoin 3 : Mise en place d'un tunnel de conversion de base avec WhatsApp Business API ou catalogue optimisé pour désengorger le service client.
+
+5. BUDGET & DÉLAIS
+- Budget évoqué pour la prestation d'accompagnement digital : 650 000 FCFA par mois (sur un contrat initial de 3 mois minimum).
+- Budget publicitaire (Facebook / Instagram Ads) en sus : Mme KOUASSI est prête à investir 300 000 FCFA à 400 000 FCFA par mois directement en achat média si le ROI est au rendez-vous.
+- Délai & Urgence : URGENT. Elle souhaite lancer la nouvelle stratégie et le site propre dans exactement 3 semaines, juste avant le lancement de leur nouvelle gamme anti-taches début août.
+
+6. OBJECTIONS & POINTS DE VIGILANCE
+- Aïcha est méfiante envers les agences/consultants : elle a payé 400 000 FCFA l'année dernière à un freelance qui a disparu avec les codes de leur page Facebook pendant 2 semaines avant de rendre un travail non terminé.
+- Il faudra la rassurer avec une méthodologie transparente, des points de suivi hebdomadaires rapides et des livrables concrets dès la première semaine.
+
+7. INFORMATIONS MANQUANTES / À CLARIFIER
+- Ont-ils un stock de photos/vidéos professionnelles de leurs produits ou faut-il prévoir un shooting photo à Abidjan dans la prestation ?
+- Qui s'occupe de la livraison des colis à Abidjan et à l'intérieur du pays (Yango Delivery, livreurs internes, Chronopost) ? Est-ce synchronisable avec les commandes ?

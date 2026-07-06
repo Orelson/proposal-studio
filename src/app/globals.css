@@ -1,0 +1,333 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+:root {
+  --color-ink: #111827;
+  --color-muted: #6b7280;
+  --color-soft: #f5f7fa;
+  --color-panel: #ffffff;
+  --color-line: #d9e0ea;
+  --color-line-soft: #e8edf3;
+  --color-navy: #17345f;
+  --color-navy-strong: #0f2545;
+  --color-navy-light: #eaf1fb;
+  --color-navy-border: #b8cce7;
+  --color-gold: #b9822e;
+  --color-gold-light: #fff6e7;
+  --color-success: #0f8a5f;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 14px 34px rgba(15, 23, 42, 0.08);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background:
+    linear-gradient(180deg, #f8fafc 0%, #f3f6f9 42%, #eef3f8 100%);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(23, 52, 95, 0.22);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--color-navy);
+  color: #fff;
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  flex-direction: column;
+  background: transparent;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  display: block;
+  padding-bottom: 72px;
+  background: transparent;
+}
+
+.main-content > .w-full.bg-white,
+.main-content > div > .w-full.bg-white {
+  background: transparent;
+}
+
+@media (min-width: 768px) {
+  .app-shell {
+    flex-direction: row;
+  }
+
+  .main-content {
+    padding-bottom: 0;
+  }
+}
+
+/* App primitives */
+.surface,
+.glass {
+  border: 1px solid var(--color-line-soft);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: var(--shadow-sm);
+}
+
+.glass-hover:hover {
+  border-color: var(--color-line);
+  box-shadow: var(--shadow-md);
+}
+
+.glass.text-white {
+  background: linear-gradient(135deg, var(--color-navy-strong), var(--color-navy));
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #fff;
+}
+
+.glass-navy {
+  background: linear-gradient(135deg, var(--color-navy-strong), #17345f);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.glass-gold {
+  background: linear-gradient(135deg, #fffaf0, #ffffff);
+  border-color: #f0dcb7;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 3px 9px;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.btn,
+.btn-minimal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.btn-sm {
+  min-height: 34px;
+  padding: 7px 12px;
+  font-size: 12px;
+}
+
+.btn-black,
+.btn-primary {
+  background: var(--color-navy);
+  border-color: var(--color-navy);
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(23, 52, 95, 0.14);
+}
+
+.btn-black:hover,
+.btn-primary:hover {
+  background: var(--color-navy-strong);
+  border-color: var(--color-navy-strong);
+}
+
+.btn-white,
+.btn-ghost {
+  background: #fff;
+  color: var(--color-ink);
+  border-color: var(--color-line);
+}
+
+.btn-white:hover,
+.btn-ghost:hover {
+  background: #f8fafc;
+  border-color: #c9d4e2;
+}
+
+.form-textarea,
+input,
+select,
+textarea {
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--color-ink);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--color-navy) !important;
+  box-shadow: 0 0 0 3px rgba(23, 52, 95, 0.1);
+}
+
+/* Harmonise legacy hand-written Tailwind pages without rewriting every view. */
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+  letter-spacing: 0;
+}
+
+.main-content .border-neutral-200,
+.main-content .border-neutral-100,
+.main-content .border-black\/\[0\.06\],
+.main-content .border-black\/\[0\.08\] {
+  border-color: var(--color-line-soft) !important;
+}
+
+.main-content .rounded-xl {
+  border-radius: 10px;
+}
+
+.main-content .rounded-2xl {
+  border-radius: 12px;
+}
+
+.main-content .bg-neutral-950 {
+  background-color: var(--color-navy) !important;
+}
+
+.main-content .hover\:bg-neutral-800:hover {
+  background-color: var(--color-navy-strong) !important;
+}
+
+.main-content .text-neutral-950,
+.main-content .text-\[\#0f172a\],
+.main-content .text-\[\#0f1f3d\] {
+  color: var(--color-ink) !important;
+}
+
+.main-content .text-neutral-500,
+.main-content .text-gray-500,
+.main-content .text-gray-600 {
+  color: var(--color-muted) !important;
+}
+
+.main-content table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.main-content thead tr {
+  background: #f8fafc;
+}
+
+.main-content tbody tr:hover {
+  background: #f7f9fc;
+}
+
+.anim-fade-up,
+.anim-fade-in {
+  animation: fade-in 220ms ease both;
+}
+
+.proposal-step-page {
+  animation: slide-in-right 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(34px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+  background-clip: content-box;
+}

@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "allowJs": false,
+    "incremental": false,
+    "isolatedModules": false,
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "noEmit": false,
+    "outDir": ".tmp-test-build",
+    "target": "ES2022",
+    "types": ["node"]
+  },
+  "include": [
+    "src/lib/auth.ts",
+    "src/lib/deepseek.ts",
+    "src/lib/file-utils.ts",
+    "src/lib/pdf/pdf-utils.ts",
+    "src/lib/pdf/proposal-html-template.ts",
+    "src/lib/security.ts",
+    "src/lib/schemas/**/*.ts",
+    "tests/**/*.ts"
+  ],
+  "exclude": ["node_modules", ".next", ".tmp-test-build"]
+}
