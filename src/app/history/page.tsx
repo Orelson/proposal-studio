@@ -3,12 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { 
-  History as HistoryIcon, 
-  Sparkles, 
-  Clock, 
   CheckCircle2, 
-  Cpu, 
-  Database,
   ArrowRight
 } from "lucide-react";
 import { getProposals, Proposal } from "@/lib/storage";
@@ -18,8 +13,12 @@ export default function HistoryPage() {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    setProposals(getProposals());
-    setMounted(true);
+    const timerId = window.setTimeout(() => {
+      setProposals(getProposals());
+      setMounted(true);
+    }, 0);
+
+    return () => window.clearTimeout(timerId);
   }, []);
 
   if (!mounted) {
@@ -84,7 +83,7 @@ export default function HistoryPage() {
               </tr>
             </thead>
             <tbody className="divide-y divide-neutral-100 text-sm">
-              {proposals.map((p, idx) => (
+              {proposals.map((p) => (
                 <tr key={p.id} className="hover:bg-neutral-50/60 transition-colors">
                   <td className="py-4 px-6 font-semibold text-neutral-900">{p.client}</td>
                   <td className="py-4 px-6 text-xs text-neutral-600">Génération de brief & 3 options tarifaires FCFA</td>

@@ -6,18 +6,14 @@ import {
   ArrowLeft, 
   Save, 
   RefreshCw, 
-  Check, 
-  Database, 
-  Settings as SettingsIcon, 
-  Sliders,
-  ShieldCheck
+  Check
 } from "lucide-react";
 
 export default function SettingsPage() {
   const [agencyName, setAgencyName] = useState("Proposal Studio CI");
   const [consultantName, setConsultantName] = useState("Ange Marius");
   const [currency, setCurrency] = useState("FCFA (UEMOA - XOF)");
-  const [aiModel, setAiModel] = useState("IA Évoluée (OpenAI Compatible)");
+  const [aiModel] = useState("IA Évoluée (OpenAI Compatible)");
   const [saved, setSaved] = useState(false);
 
   const handleSave = (e: React.FormEvent) => {

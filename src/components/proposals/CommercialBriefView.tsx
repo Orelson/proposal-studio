@@ -22,7 +22,6 @@ import {
   HelpCircle, 
   ChevronRight, 
   Sparkles,
-  Award,
   Building2
 } from "lucide-react";
 import type { ReactNode } from "react";

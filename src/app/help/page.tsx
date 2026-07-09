@@ -3,11 +3,6 @@
 import React from "react";
 import Link from "next/link";
 import { 
-  HelpCircle, 
-  BookOpen, 
-  MessageSquare, 
-  FileText, 
-  Sparkles, 
   ArrowRight,
   ShieldCheck,
   Zap

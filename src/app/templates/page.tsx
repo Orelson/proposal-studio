@@ -3,13 +3,8 @@
 import React from "react";
 import Link from "next/link";
 import { 
-  FolderKanban, 
   Plus, 
-  ArrowRight, 
-  CheckCircle, 
-  Sparkles,
-  FileText,
-  DollarSign
+  ArrowRight
 } from "lucide-react";
 
 const TEMPLATES = [

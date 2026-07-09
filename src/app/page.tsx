@@ -9,7 +9,6 @@ import {
   Sun,
   Moon,
   Calendar,
-  ChevronDown,
   ArrowRight,
   Trash2,
   ExternalLink
@@ -23,8 +22,12 @@ export default function DashboardPage() {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    setProposals(getProposals());
-    setMounted(true);
+    const timerId = window.setTimeout(() => {
+      setProposals(getProposals());
+      setMounted(true);
+    }, 0);
+
+    return () => window.clearTimeout(timerId);
   }, []);
 
   const toggleTheme = () => setTheme(theme === "light" ? "dark" : "light");

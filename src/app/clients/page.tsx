@@ -3,13 +3,10 @@
 import React, { useState, useEffect, useMemo } from "react";
 import Link from "next/link";
 import { 
-  Users, 
   Search, 
   Plus, 
   Mail, 
-  Phone, 
   MapPin, 
-  ArrowRight,
   ExternalLink
 } from "lucide-react";
 import { getProposals, Proposal, formatFCFA } from "@/lib/storage";
@@ -29,8 +26,12 @@ export default function ClientsPage() {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    setProposals(getProposals());
-    setMounted(true);
+    const timerId = window.setTimeout(() => {
+      setProposals(getProposals());
+      setMounted(true);
+    }, 0);
+
+    return () => window.clearTimeout(timerId);
   }, []);
 
   const clients = useMemo(() => {

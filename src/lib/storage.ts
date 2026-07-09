@@ -9,8 +9,8 @@ export interface Proposal {
   status: "Acceptée" | "En attente" | "Brouillon IA" | "Refusée";
   date: string;
   notes?: string;
-  brief?: any;
-  recommendation?: any;
+  brief?: unknown;
+  recommendation?: unknown;
 }
 
 const STORAGE_KEY = "proposal_studio_data_v1";
